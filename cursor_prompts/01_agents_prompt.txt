@@ -1,0 +1,5 @@
+Создай/обнови файл config/agents.yaml для CrewAI проекта.
+Требования:
+- 4 агента: pm, scraper, seo, planner (описания краткие на русском).
+- scraper должен иметь tools: ["web_fetch"].
+- verbose: true для всех.

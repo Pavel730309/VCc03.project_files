@@ -1,0 +1,7 @@
+Создай/обнови crew.py:
+- Загружай .env (OPENAI_API_KEY, OPENAI_API_BASE, OPENAI_MODEL).
+- Определи 4 агента и 5 задач (см. YAML).
+- Добавь простой инструмент web_fetch (requests+bs4) в tools/web_fetch.py и подключи его к scraper.
+- Процесс: Process.sequential, verbose=True.
+- CLI: аргумент --query.
+- Вывод: в конце напечатать '=== FINAL REPORT ===' и результат.

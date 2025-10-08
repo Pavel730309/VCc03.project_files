@@ -1,0 +1,2 @@
+Создай/обнови файл config/tasks.yaml с задачами: research, extract_keywords, clusterize, build_outline, finalize.
+Опиши expected_output и agent для каждой задачи (pm/seo/planner). Язык — русский.

@@ -1,0 +1,1 @@
+Скриншот A: Cursor с файлами agents.yaml и tasks.yaml

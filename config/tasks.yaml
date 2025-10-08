@@ -1,0 +1,30 @@
+research:
+  description: |
+    Собери 10-15 релевантных URL по теме «сканер штрих-кодов 2D C70 / купить / обзор / сравнение».
+    Сделай краткие заметки по УТП/характеристикам/цене.
+  expected_output: "JSON со списком URL и конспектами (utm, цена, основные тезисы)."
+  agent: "pm"
+
+extract_keywords:
+  description: |
+    На основе исследованных URL и данных Scraper выдели ключевые фразы, биграммы, интенты (инфо/коммерц).
+  expected_output: "JSON со списками ключей и пометками интента."
+  agent: "seo"
+
+clusterize:
+  description: |
+    Сгруппируй ключевые фразы по секциям лендинга (H1-H3). Отметь главные/поддерживающие.
+  expected_output: "JSON с кластерами: {{section: [keywords...]}}."
+  agent: "seo"
+
+build_outline:
+  description: |
+    На базе кластеров предложи структуру лендинга C70: блоки, заголовки, тезисы, FAQ, CTA. Добавь мини-ТЗ.
+  expected_output: "Markdown-черновик структуры + бриф."
+  agent: "planner"
+
+finalize:
+  description: |
+    Объедини результаты в единый отчёт (ключи, кластера, структура). Подготовь краткий executive summary.
+  expected_output: "Markdown/JSON отчёт и краткое резюме."
+  agent: "pm"
